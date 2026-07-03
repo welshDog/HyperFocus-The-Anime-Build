@@ -45,7 +45,7 @@ Anime extreme close-up of a single glowing data node in a perfect digital grid. 
 
 ### S1-03 | TITLE CARD | Nexus City Data Stats Overlay
 ```
-Anime title card design. Dark black background with faint glitching city grid lines. Clean white sans-serif tech font displaying: "NEXUS CITY. POPULATION: 9.4 MILLION." second line "THE GRID UPTIME: 99.97%" third line "ANOMALY LOG: 1 INCIDENT — CLASSIFIED" in warning red. Glitch distortion effect on the text edges. Subtle neon blue grid lines underneath. Minimal, cinematic, anime opening title aesthetic.
+Anime title card design. Dark black background with faint glitching city grid lines. Clean white sans-serif tech font displaying: "NEXUS CITY. POPULATION: 8 MILLION." second line "THE GRID UPTIME: 99.97%" third line "ANOMALY LOG: 1 INCIDENT — CLASSIFIED" in warning red. Glitch distortion effect on the text edges. Subtle neon blue grid lines underneath. Minimal, cinematic, anime opening title aesthetic.
 --ar 16:9 --style anime
 ```
 

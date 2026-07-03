@@ -34,7 +34,7 @@
 *Like it was never there.*
 
 **TITLE CARD — glitch effect:**
-> **NEXUS CITY. POPULATION: 9.4 MILLION.**  
+> **NEXUS CITY. POPULATION: 8 MILLION.**  
 > **THE GRID UPTIME: 99.97%**  
 > **ANOMALY LOG: 1 INCIDENT — CLASSIFIED**
 
