@@ -129,6 +129,176 @@ SHOTS = {
             "everything changes." + STYLE_TAGS
         ),
     },
+    "S1-01": {
+        "aspect": "16:9",
+        "prompt": (
+            "Anime abstract digital space establishing shot. Vast luminous "
+            "network of interconnected nodes and pathways stretching to "
+            "infinity. Glowing blue and cyan grid lines flowing like liquid "
+            "light. Every node pulsing with perfect steady rhythm. Clean, "
+            "pristine, beautiful. No humans, pure data architecture. Deep blue "
+            "and cyan on black. Ethereal, god-like perspective, zoomed out. "
+            "Cyberpunk anime background art, cinematic wide." + STYLE_TAGS
+        ),
+    },
+    # Clean-room: calm Lydrix — no technopath/glow words (see S2-03 note).
+    "S2-02": {
+        "aspect": "9:16",
+        "prompt": (
+            "Anime medium shot, quiet young man seen from behind moving "
+            "through a dense city crowd at morning rush. Lean build, plain "
+            "matte black hooded jacket, short messy dark hair, white earphone "
+            "cables visible, dark sunglasses arms visible from behind. He "
+            "moves fluidly through the crowd like water around stones — "
+            "deliberate, controlled. Other commuters busy around him, tall "
+            "modern buildings with big advertising screens above. Morning "
+            "city light. Cool blue and dark urban tones. Studio Trigger "
+            "aesthetic, crisp line art, sharp focus, cinematic lighting, "
+            "highly detailed."
+        ),
+    },
+    "S2-04": {
+        "aspect": "16:9",
+        "prompt": (
+            "Anime point of view shot, cyberpunk city street seen through a "
+            "technopath's perception. Normal street scene underneath but "
+            "overlaid with a superimposed data layer — every person "
+            "surrounded by a faint aura of data signals, every device "
+            "emitting a visible frequency line, buildings showing their Grid "
+            "connections as thin glowing threads. The whole city is screaming "
+            "in code. Overwhelming but structured. Cool blue UI lines on warm "
+            "city background. Cyberpunk anime HUD aesthetic." + STYLE_TAGS
+        ),
+    },
+    "S4-01": {
+        "aspect": "16:9",
+        "prompt": (
+            "Anime villain environment establishing shot. Underground tunnel "
+            "network beneath a cyberpunk city. Walls completely covered in "
+            "illegal data feeds — live holographic streams of every city "
+            "camera and sensor. Dark, damp, oppressive. Faint corrupted Grid "
+            "signal flickering on broken screens. Cables everywhere, makeshift "
+            "blue and purple lighting. Five silhouettes visible in the space — "
+            "seated, standing, looming, hiding. Dark green, black and "
+            "corrupted neon palette. Atmospheric and dangerous." + STYLE_TAGS
+        ),
+    },
+    # Canon: The Static is EXACTLY five members — count them in review.
+    "S4-02": {
+        "aspect": "16:9",
+        "prompt": (
+            "Anime villain team lineup of exactly five villains standing in a "
+            "row in an underground data-filled lair. From left to right: "
+            "first, a young chaotic hacker cross-legged on a server rack with "
+            "wild asymmetrical neon pink and green hair, grinning at a "
+            "holoscreen. Second, a single ghost-like silhouette half-hidden "
+            "in darkness, featureless, like a person-shaped hole in the "
+            "scene. Third and centre, the leader: tall imposing male seated "
+            "on a throne of server hardware, long angular dark coat with high "
+            "collar, sleek smooth rounded dark visor with one cold glowing "
+            "blue eye, no helmet, completely still. Fourth, an elegant young "
+            "woman in a layered cyber coat with wired jewellery on her "
+            "fingers, arms folded, watching. Fifth, a large heavy brute with "
+            "mechanical augmented arms and an impatient posture. No other "
+            "people anywhere in the scene. Dramatic moody underground "
+            "lighting, corrupted neon palette. Studio Trigger villain scene "
+            "aesthetic." + STYLE_TAGS
+        ),
+    },
+    "S5-01": {
+        "aspect": "16:9",
+        "prompt": (
+            "Anime wide street shot, busy cyberpunk city main boulevard, "
+            "daytime. Everything normal for one moment — then a traffic light "
+            "glitches, turns red-green-dead. A delivery drone clips a building "
+            "corner and sparks. Shop display screens go black one after "
+            "another in sequence. People's phones die simultaneously. The "
+            "cascade spreading outward visually from one point. Panic "
+            "beginning at the edges of the crowd. Cool blue and neon palette, "
+            "sudden energy shift. Dynamic anime background art." + STYLE_TAGS
+        ),
+    },
+    "S5-02": {
+        "aspect": "16:9",
+        "prompt": (
+            "Anime medium shot, a large transit bus stopped dead in the middle "
+            "of a busy cyberpunk city road. Passengers inside visible through "
+            "glass panels — panicking, hammering on doors and windows. Doors "
+            "sealed shut, panel lights dead. People outside looking in "
+            "helplessly. Chaos spreading in the background. Daytime city "
+            "light, tense urgent energy. Anime scene, cinematic composition, "
+            "people in danger beat." + STYLE_TAGS
+        ),
+    },
+    # Clean-room: calm Lydrix — no technopath/glow words (see S2-03 note).
+    "S6-01": {
+        "aspect": "9:16",
+        "prompt": (
+            "Anime medium shot, quiet young man frozen mid-step on a city "
+            "pavement. Plain matte black hooded jacket, short messy dark "
+            "hair, opaque dark sunglasses, white earphones in. He has stopped "
+            "completely — body language suddenly still, head slightly tilted, "
+            "sensing something wrong that nobody else has noticed yet. Behind "
+            "him the street is starting to go wrong: a traffic signal dead, "
+            "people looking at dead phones, confusion beginning. Tense, "
+            "quiet, loaded moment before action. Cool blue city tones. Studio "
+            "Trigger aesthetic, crisp line art, sharp focus, cinematic "
+            "lighting, highly detailed."
+        ),
+    },
+    "S6-04": {
+        "aspect": "16:9",
+        "prompt": (
+            "Anime wide shot, a lone young man in plain dark streetwear and "
+            "dark sunglasses standing completely still at the centre of a "
+            "failing city junction. Stopped bus behind him, crowd panicking to "
+            "either side, dead traffic lights and dark screens around him. One "
+            "deep breath visible in the posture. The eye of the storm. "
+            "Dramatic wide composition, cool blue city chaos framing one calm "
+            "central figure. Studio Trigger composition aesthetic, cinematic, "
+            "crisp line art, sharp focus, highly detailed."
+        ),
+    },
+    "S6-07": {
+        "aspect": "16:9",
+        "prompt": (
+            "Anime wide shot, city junction at night. Bus doors opening, "
+            "lights clicking back on in sequence, drones returning to "
+            "formation, security doors releasing. The cascade failure "
+            "reversing outward from one point. The crowd going from panic to "
+            "stillness. Cool blue Grid lines restoring across buildings in "
+            "sequence. One small figure standing at the centre, hands lowered, "
+            "posture slightly dropped. Wide relief shot. Anime background "
+            "environment art, restoration energy." + STYLE_TAGS
+        ),
+    },
+    "S10-01": {
+        "aspect": "16:9",
+        "prompt": (
+            "Anime environment establishing shot, small independent workshop "
+            "on a quiet cyberpunk city street at dusk. Above the door a "
+            'hand-painted wooden sign in English reads "MAKE IT WORK" in '
+            "friendly brushed lettering. Warm amber and orange glowing light "
+            "spilling through windows, tools and art pieces visible inside. "
+            "Potted plants near the door. Cool blue and purple dusk sky and "
+            "neon city behind it — the warm shop glowing like a beacon in the "
+            "cold. Studio Ghibli warmth meets cyberpunk city." + STYLE_TAGS
+        ),
+    },
+    "S12-02": {
+        "aspect": "16:9",
+        "prompt": (
+            "Anime long shot, imposing villain figure in a long angular dark "
+            "coat seen from behind, standing facing a massive screen showing a "
+            "live holographic map of an entire city. The city's Grid visible "
+            "as glowing blue network lines spreading across the map. He is "
+            "utterly still, looking at the whole city, thinking. One small "
+            "detail: in one quiet district of the map, a single warm amber "
+            "light dot glowing among the cold blue — a workshop. Vast and "
+            "cold underground space around him. Cyberpunk anime, "
+            "philosophical villain beat." + STYLE_TAGS
+        ),
+    },
     "S12-03": {
         "aspect": "9:16",
         "prompt": (

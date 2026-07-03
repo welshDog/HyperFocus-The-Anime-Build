@@ -62,18 +62,20 @@ For each shot:
 - [x] ⭐ S12-03 generated · [ ] animated
 - [x] ⭐ S10-02 generated · [ ] animated
 - [x] ⭐ S4-04 generated · [ ] animated
-- [ ] S1-01 generated · [ ] animated
-- [ ] S2-02 generated · [ ] animated
-- [ ] S2-04 generated · [ ] animated
-- [ ] S4-01 generated · [ ] animated
-- [ ] S4-02 generated · [ ] animated
-- [ ] S5-01 generated · [ ] animated
-- [ ] S5-02 generated · [ ] animated
-- [ ] S6-01 generated · [ ] animated
-- [ ] S6-04 generated · [ ] animated
-- [ ] S6-07 generated · [ ] animated
-- [ ] S10-01 generated · [ ] animated
-- [ ] S12-02 generated · [ ] animated
+- [x] S1-01 generated · [ ] animated
+- [x] S2-02 generated · [ ] animated
+- [x] S2-04 generated · [ ] animated
+- [x] S4-01 generated · [ ] animated
+- [x] S4-02 generated · [ ] animated
+- [x] S5-01 generated · [ ] animated
+- [x] S5-02 generated · [ ] animated
+- [x] S6-01 generated · [ ] animated
+- [x] S6-04 generated · [ ] animated
+- [x] S6-07 generated · [ ] animated
+- [x] S10-01 generated · [ ] animated
+- [x] S12-02 generated · [ ] animated
+
+🎉 **17/17 teaser keyframes generated 2026-07-03** — next: animation pass (Veo), VO, music, cut.
 - [ ] VO pulls recorded (Lydrix / Kat / Static King)
 - [ ] Music bed placed
 - [ ] 60s cut assembled in Resolve
