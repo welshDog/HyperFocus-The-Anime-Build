@@ -32,12 +32,14 @@
 - [ ] Export Episode 1 pilot version
 
 ## Priority Shots To Generate First
-- [ ] S1-03 Title Card
-- [ ] S2-03 Lydrix close-up
-- [ ] S4-04 Static King reveal
-- [ ] S6-05 Hyperfocus activation
-- [ ] S10-02 First meeting wide
-- [ ] S12-03 Final villain close-up
+- [x] S1-03 Title Card
+- [x] S2-03 Lydrix close-up
+- [x] S4-04 Static King reveal
+- [x] S6-05 Hyperfocus activation
+- [x] S10-02 First meeting wide
+- [x] S12-03 Final villain close-up
+
+✅ All 6 generated 2026-07-03 via Vertex AI Imagen 4 (`production/generate_priority_shots.py`) → `art/generated/episode_01/`
 
 ## Quick Win Rule
 If stuck, finish **one shot**. One shot counts.

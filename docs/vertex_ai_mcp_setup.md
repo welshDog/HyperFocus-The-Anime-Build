@@ -8,11 +8,15 @@
 ## Prerequisites Checklist
 
 - [x] Google Cloud account set up
-- [ ] Billing enabled on your GCP project
-- [ ] Vertex AI API enabled
-- [ ] Node.js v18+ installed on your machine
-- [ ] Bun installed
-- [ ] gcloud CLI installed
+- [x] Billing enabled on your GCP project (`hyperfocus-anime`, linked 2026-07-03)
+- [x] Vertex AI API enabled
+- [ ] Node.js v18+ installed on your machine (only needed for the MCP server route)
+- [ ] Bun installed (only needed for the MCP server route)
+- [x] gcloud CLI installed (`%LOCALAPPDATA%\Google\Cloud SDK\google-cloud-sdk\bin`)
+
+> **Shortcut in use:** `production/generate_priority_shots.py` calls the Imagen REST API
+> directly with `gcloud` auth — no MCP server needed for still generation.
+> Model in use: `imagen-4.0-generate-001`. First 6 priority shots generated 2026-07-03.
 
 ---
 

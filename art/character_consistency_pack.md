@@ -36,6 +36,8 @@ shades glowing electric blue, glowing circuit patterns across clothing, floating
 ```
 **Hard rules:** shades ALWAYS on. Circuit glow ONLY in Hyperfocus Mode. Never smiling for crowds. Palette: cool blue and dark tones.
 
+> ⚠️ **Generation gotcha (proven on Imagen 4):** for CALM (non-Hyperfocus) Lydrix shots, do NOT use the words "technopath", "cyberpunk", "glitch", or any glow vocabulary — even as negations ("no glowing lines" still produces glowing lines). Write a clean-room prompt: "quiet young man, plain matte black hoodie, opaque dark sunglasses, white earphones". See the working S2-03 prompt in `../production/generate_priority_shots.py`.
+
 **Character sheet prompt:**
 ```
 Anime character sheet, white background, multiple angles. Young male technopath, early 20s. Dark streetwear with glowing circuit seams. Dark tech shades. Earphones. Lean build. Front, side, and back view. Expression sheet showing calm, focused, hyperfocus mode activated. Cyberpunk anime style, cool blue and dark tones.

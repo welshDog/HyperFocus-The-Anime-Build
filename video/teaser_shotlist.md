@@ -57,11 +57,11 @@ For each shot:
 
 ## Tracker
 
-- [ ] ⭐ S6-05 generated · [ ] animated
-- [ ] ⭐ S2-03 generated · [ ] animated
-- [ ] ⭐ S12-03 generated · [ ] animated
-- [ ] ⭐ S10-02 generated · [ ] animated
-- [ ] ⭐ S4-04 generated · [ ] animated
+- [x] ⭐ S6-05 generated · [ ] animated
+- [x] ⭐ S2-03 generated · [ ] animated
+- [x] ⭐ S12-03 generated · [ ] animated
+- [x] ⭐ S10-02 generated · [ ] animated
+- [x] ⭐ S4-04 generated · [ ] animated
 - [ ] S1-01 generated · [ ] animated
 - [ ] S2-02 generated · [ ] animated
 - [ ] S2-04 generated · [ ] animated
