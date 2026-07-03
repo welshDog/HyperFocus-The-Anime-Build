@@ -1,22 +1,76 @@
 # 🎬 Hyperfocus Mode — The Anime Build
 
-A neurodivergent technopath called **Lydrix** can make anything from anything when his mind locks into absolute focus. This is the story of how he stops hiding and starts building a better world.
+> *"Being different is not the problem. The world not understanding you is."*
 
-## 📁 What's in here
+A neurodivergent technopath called **Lydrix** can build anything from anything when his mind locks into absolute focus. This is the story of how he stops hiding and starts building a better world — and this repo is the full, public production base for making it real.
 
-- `characters/lydrix.md` — Main character sheet
-- `characters/kat.md` — Kat character sheet
-- `villains/the_static.md` — Villain crew notes
-- `story/opening_scene.md` — Full opening scene screenplay
-- `story/story_bible.md` — Core story, theme, and arc
+**⚡ New here? Start with the [Project Vision](docs/project_vision.md) or the [Pitch One-Pager](PITCH.md).**
 
-## 🎯 Core theme
+---
+
+## 📊 Status Board
+
+| Phase | Status |
+|---|---|
+| Pitch, story bible, season 1 arc (12 eps) | ✅ Done |
+| Episode 1 screenplay — *"Overload and Sparks"* | ✅ Done |
+| Full production package (shots, motion, audio, assembly) | ✅ Done |
+| Teaser trailer script (60s / 30s / 15s) | ✅ Done |
+| Funding & pitch strategy | ✅ Done |
+| **Character sheets + keyframe generation** | 🔨 **Up next** |
+| Teaser cut → Episode 1 pilot | ⏳ After that |
+
+Live progress: [Episode 1 Finish Checklist](production/episode_01_finish_checklist.md) · [Teaser Shotlist](video/teaser_shotlist.md)
+
+---
+
+## 📁 Repo Map
+
+### 🎯 Start Here
+- [`PITCH.md`](PITCH.md) — series pitch one-pager
+- [`docs/project_vision.md`](docs/project_vision.md) — supporter-facing overview
+- [`SKILL.md`](SKILL.md) — the canon bible + AI production super-skill
+
+### 📖 Story
+- [`story/story_bible.md`](story/story_bible.md) — theme, arcs, world
+- [`story/episode_01_script.md`](story/episode_01_script.md) — full Episode 1 screenplay
+- [`story/opening_scene.md`](story/opening_scene.md) · [`story/world_lore.md`](story/world_lore.md)
+
+### 🦸 Characters & World
+- [`characters/`](characters/) — Lydrix, Kat, Bolt
+- [`villains/`](villains/) — The Static: Static King, Glitch, ByteWitch, Null, Overclock
+- [`locations/`](locations/) — Make It Work, Nexus City
+
+### 🎨 Art & Production Pipeline
+- [`art/character_consistency_pack.md`](art/character_consistency_pack.md) — **canonical generation prompts v1.0**
+- [`art/episode_01_shot_prompts.md`](art/episode_01_shot_prompts.md) — all 39 Episode 1 keyframe prompts
+- [`production/pipeline_plan.md`](production/pipeline_plan.md) — the staged build, tool stack, and gates
+- [`video/episode_01_motion_notes.md`](video/episode_01_motion_notes.md) · [`audio/episode_01_audio_guide.md`](audio/episode_01_audio_guide.md) · [`audio/voice_scripts/`](audio/voice_scripts/)
+- [`production/episode_01_assembly_guide.md`](production/episode_01_assembly_guide.md)
+- [`docs/vertex_ai_mcp_setup.md`](docs/vertex_ai_mcp_setup.md) — Imagen/Veo generation setup (~$10–20 for all of EP1)
+
+### 📣 Outreach & Funding
+- [`marketing/teaser_trailer_script.md`](marketing/teaser_trailer_script.md) — "Find The Warm Light" 60/30/15s
+- [`marketing/supporter_pitch.md`](marketing/supporter_pitch.md) — backer & sponsor pitch
+- [`hyperfocus_mode_funding_plan.md`](hyperfocus_mode_funding_plan.md) — full funding strategy
+- [`docs/streamer_pitch_strategy.md`](docs/streamer_pitch_strategy.md) — phased route to platforms
+
+---
+
+## 🎯 Core Theme
 
 **Being different is not the problem. The world not understanding you is.**
 
-## 🛠️ Built with
+Neurodivergence isn't a flaw to overcome — it's the source of the power. The villains are burnout and overload made real. The heroes win with systems, allies, and tools. *Make it work*, not *try harder*.
 
-- Big ideas
-- Hyperfocus energy
-- AI tools
-- WelshDog and Perplexity AI
+---
+
+## 🛠️ Built With
+
+- Big ideas · Hyperfocus energy · AI tools
+- **WelshDog (Lyndon Williams)** — Hyperfocus Zone Ltd, S. Wales, UK
+- Perplexity AI + Claude
+
+**Working rule:** if stuck, finish one shot. One shot counts.
+
+> *"Rebuild the system. Or watch it burn."*
