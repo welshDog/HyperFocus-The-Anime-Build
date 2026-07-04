@@ -37,15 +37,53 @@ MODELS = [
 MAX_ACTIVE = 4          # concurrent long-running operations
 POLL_SECONDS = 15
 OP_TIMEOUT = 900        # per-clip generation timeout
+MAX_SHOT_RETRIES = 4    # re-queues per shot after server load-kills (code 8)
 
 STYLE = (
     " Anime style, clean 2D cel animation feel, smooth 24fps motion, "
     "consistent character design, no morphing, no camera shake unless directed."
 )
 
+PORTRAIT_SHOTS = {"S2-02", "S2-03", "S3-02", "S3-05", "S4-03", "S4-04",
+                  "S6-01", "S7-01", "S8-02", "S8-03", "S9-02", "S10-03",
+                  "S10-04", "S11-06", "S12-03"}
+
 # Motion direction from video/episode_01_motion_notes.md.
 # durations: Veo 3.x accepts 4/6/8s; Veo 2 accepts 5-8s (mapped at request time).
+# 1:1 keyframes (S3-04, S6-06, S11-02, S11-05) render 16:9 — Veo has no 1:1.
 SHOTS = {
+    "S1-02": (4, "Slow zoom into the single corrupted node on the glowing grid. The node flickers with one-frame glitch pops and a slight chromatic tear while everything around it stays calm and steady. Unease, something tiny but wrong." + STYLE),
+    "S1-03": (4, "Static title card frame. Glitch flicker and scanline distortion ripple across the text. The red CLASSIFIED line pulses like a warning. Hard anime cold-open energy, minimal motion otherwise." + STYLE),
+    "S2-01": (4, "Lateral tracking shot drifting across the crowded morning boulevard. Layered parallax: advertising screens flicker, drones drift overhead in formation, commuters flow like machinery. The city as overwhelming, beautiful noise." + STYLE),
+    "S2-05": (4, "Camera eases sideways with the young man as he steps to the edge of the pavement, one hand on the wall, head down, taking a breath. The crowd streaks past faster than him, slightly blurred. A quiet self-regulation beat inside the rush." + STYLE),
+    "S2-06": (4, "Slight tilt down as spilled items settle on the pavement, then the frame holds as the young man in black quietly enters and kneels to help gather them. Everyone else keeps walking past. Understated, kind, no drama." + STYLE),
+    "S3-01": (6, "Slow pan across the warm workshop interior from left to right. Tiny living details animate: dust motes in the window light, a hanging tool swaying gently, warm lamplight flickering. The room feels alive and loved." + STYLE),
+    "S3-02": (4, "Gentle push-in on the woman as she writes on paper with the phone held to her shoulder. Her pen moves, her head tilts slightly, a small smirk forms. Warm, confident, practical energy." + STYLE),
+    "S3-03": (4, "Dolly alongside the small robot as he rolls in through the doorway, satchel bouncing, a tiny wobble in his stride. He looks proud of himself. Charming, bouncy entrance full of personality." + STYLE),
+    "S3-04": (4, "Minimal push-in on the robot's huge round optical eyes. A tiny blink, warm light reflections shifting in the lenses, the smile widening a fraction. Pure comedy beat held on the eyes." + STYLE),
+    "S3-05": (4, "Tiny upward tilt revealing the hand-painted sign, then settling back down on the small robot standing proud in his corner. His charging light pulses softly. Cosy, warm micro-beat." + STYLE),
+    "S4-03": (4, "Slight slow arc move around the grinning hacker's face as code reflections crawl across her skin. Her eyes flick across the holoscreen, grin widening. Playful menace, kinetic energy under the stillness." + STYLE),
+    "S5-03": (4, "Wide static frame while the failure wave propagates outward through the street: lights die in sequence, security doors slam, drones veer off course, people scatter. A visible shockwave of systems going dark." + STYLE),
+    "S6-02": (4, "POV drift forward toward the origin point of the cascade map. Red threads pulse outward, black dead zones bloom where systems die, the hot spot blazes brighter. Urgent readable pattern." + STYLE),
+    "S6-03": (4, "Side tracking shot as the young man strides toward the chaos while everyone else flees the other way. His head turns methodically, cataloguing scrap, signage, the broken droid, cable conduit. Purposeful, calm forward motion." + STYLE),
+    "S6-06": (4, "Tight insert: the hand slots the scrap-built relay into the junction panel. Sparks settle, the blue glow stabilises, surrounding lights flicker back to life. One clean, satisfying mechanical click of a moment." + STYLE),
+    "S7-01": (4, "Slow heavy push-in on the exhausted young man. His hands tremble slightly at his sides, shoulders sinking, breath visible. The crowd and screens behind him feel too loud, too bright, pressing in. The cost after the power." + STYLE),
+    "S7-02": (4, "Unsteady POV sway looking out at the crowd. Phone screens rise into frame one after another, faces point and murmur, focus shifts nervously between them. Uncomfortable, observed, exposed." + STYLE),
+    "S7-03": (4, "Hold the frame as the young man turns, pulls his hood up and slips into the crowd, moving away with quiet deliberate speed. The crowd keeps buzzing where he was. He is simply gone. Anti-hero exit, no celebration." + STYLE),
+    "S8-01": (4, "Slow pan across the five villains' faces lit by looping replay footage. Screen flicker plays over their skin: the hacker leans in excited, the elegant woman analyses, the brute shifts impatiently, the shadow stays frozen, the leader watches unreadable." + STYLE),
+    "S8-02": (4, "Small push-in as the hacker's finger freezes the frame on the holoscreen and her grin widens further. Code light dances on her face. The exact moment an obsession is born." + STYLE),
+    "S8-03": (4, "Slow push-in from profile toward the villain's eye line as he studies the paused face on the screen. The screen light reflects off his visor, his one blue eye glowing steadily brighter. A hunter recognising a worthy target." + STYLE),
+    "S9-01": (4, "Over-shoulder push-in toward the old tablet as shaky junction footage loops on the small screen. The woman leans in slightly, elbow on the bench. Warm workshop light, quiet focus." + STYLE),
+    "S9-02": (4, "Tiny push-in only. Her eyes sharpen, her expression settles into certainty — a decision being made before any words. Warm light, intimate stillness." + STYLE),
+    "S10-03": (4, "Slight push-in from the side angle. The key action: he pulls one earphone out and lets it hang. He looks toward the warm doorway light off-screen and does not move away. The first true pause of his day." + STYLE),
+    "S10-04": (4, "Intimate close push-in as warm window light creeps across his face and sunglasses, replacing the cold blue of the city. Something in his expression softens by a single degree. Safety landing before words do." + STYLE),
+    "S11-01": (4, "Slow pan through the warm evening workshop, landing on the young man standing rigid by the workbench, visibly cataloguing everything at once. Busy background detail, soft ambient motion, warm amber light." + STYLE),
+    "S11-02": (4, "Quick clean insert: the hand lifts the wrench from the floor and places it precisely on its hook. Exact, decisive motion, then stillness. One-shot deadpan character joke." + STYLE),
+    "S11-03": (4, "Quick lateral moves following the woman as she hunts through the workshop, pulling things aside, checking under sketches, muttering. Objects shift everywhere. Confident chaos in motion." + STYLE),
+    "S11-04": (4, "Slight snap push-in for comedy emphasis as the woman points in indignation, holding the pose, mouth mid-outburst. Behind her the young man keeps calmly reorganising the shelf without pausing. Big comedy beat." + STYLE),
+    "S11-05": (4, "Almost static close-up on the robot's huge round eyes. Micro eye-shape changes — the anime equivalent of desperately suppressing laughter and losing. A tiny mechanical shiver. Reaction-shot punchline." + STYLE),
+    "S11-06": (4, "Hold the frame as the young man steps back from the red toolbox, perfectly neutral, while it stays ominously in the foreground. His head stays angled toward it a beat too long. Deadpan exit button." + STYLE),
+    "S12-01": (4, "Slow lateral creep across the empty data room. The leader reviews the glowing dossier device in his hands; beside him the shadow figure stands perfectly still. Screens flicker faintly. Cold, quiet threat." + STYLE),
     "S1-01": (4, "Slow steady camera push forward through the luminous data grid. A subtle pulse ripple travels through the glowing nodes in rhythm. Perfect, calm, pristine digital world." + STYLE),
     "S2-02": (4, "Follow camera from behind with a gentle handheld sway as the young man in the black hoodie walks forward. The crowd flows and parts around him naturally. He moves deliberately, controlled, unhurried." + STYLE),
     "S2-03": (4, "Very slow push-in on his face. He stays almost perfectly still, jaw tight, holding composure. The blurred city background blooms and drifts slightly behind him, hinting at overstimulation." + STYLE),
@@ -98,7 +136,7 @@ def duration_for(model: str, seconds: int) -> int:
 def submit(project: str, token: str, model: str, shot_id: str) -> str:
     seconds, prompt = SHOTS[shot_id]
     png = (IMG_DIR / f"{shot_id}.png").read_bytes()
-    aspect = "9:16" if shot_id in ("S2-02", "S2-03", "S4-04", "S6-01", "S12-03") else "16:9"
+    aspect = "9:16" if shot_id in PORTRAIT_SHOTS else "16:9"
     params = {
         "aspectRatio": aspect,
         "durationSeconds": duration_for(model, seconds),
@@ -143,17 +181,33 @@ def save_result(shot_id: str, result: dict) -> str:
 
 
 def pick_model(project: str, token: str, probe_shot: str) -> tuple[str, str]:
-    """Try models until one accepts a submission; returns (model, first op name)."""
-    for model in MODELS:
-        try:
-            op = submit(project, token, model, probe_shot)
-            print(f"🎥 model in use: {model}", flush=True)
-            return model, op
-        except urllib.error.HTTPError as e:
-            detail = e.read().decode(errors="replace")[:200]
-            print(f"   ⚠️ {model}: HTTP {e.code} — {detail}", flush=True)
-            if e.code not in (403, 404, 400):
-                raise
+    """Try models until one accepts a submission; returns (model, first op name).
+
+    429 = service temporarily out of capacity → back off and retry the whole
+    list (up to ~30 min) instead of dying on the first submit.
+    """
+    for attempt in range(30):
+        saw_capacity = False
+        for model in MODELS:
+            try:
+                op = submit(project, token, model, probe_shot)
+                print(f"🎥 model in use: {model}", flush=True)
+                return model, op
+            except urllib.error.HTTPError as e:
+                detail = e.read().decode(errors="replace")[:200]
+                print(f"   ⚠️ {model}: HTTP {e.code} — {detail}", flush=True)
+                if e.code == 429:
+                    saw_capacity = True
+                    continue
+                if e.code not in (403, 404, 400):
+                    raise
+        if not saw_capacity:
+            break
+        wait = min(60 * (attempt + 1), 300)
+        print(f"   ⏳ capacity exhausted — retrying in {wait}s "
+              f"(attempt {attempt + 1}/30)", flush=True)
+        time.sleep(wait)
+        token = run_gcloud("auth", "print-access-token")
     sys.exit("No Veo model available on this project.")
 
 
@@ -175,6 +229,7 @@ def main() -> None:
     token_time = time.time()
 
     results: dict[str, str] = {}
+    retries: dict[str, int] = {}
     first = queue.pop(0)
     model, first_op = pick_model(project, token, first)
     active = {first: (first_op, time.time())}
@@ -206,10 +261,20 @@ def main() -> None:
                 e.read()
                 continue  # transient poll error — retry next round
             if done is not None:
-                results[shot_id] = save_result(shot_id, done)
-                print(f"   {'✅' if results[shot_id].startswith('ok') else '❌'} "
-                      f"{shot_id}: {results[shot_id]}", flush=True)
+                outcome = save_result(shot_id, done)
                 del active[shot_id]
+                # "code": 8 = server high-load kill — re-queue, don't fail
+                if ('"code": 8' in outcome or "high load" in outcome) \
+                        and retries.get(shot_id, 0) < MAX_SHOT_RETRIES:
+                    retries[shot_id] = retries.get(shot_id, 0) + 1
+                    queue.append(shot_id)
+                    print(f"   🔁 {shot_id}: load-killed — re-queued "
+                          f"(retry {retries[shot_id]}/{MAX_SHOT_RETRIES})",
+                          flush=True)
+                    continue
+                results[shot_id] = outcome
+                print(f"   {'✅' if outcome.startswith('ok') else '❌'} "
+                      f"{shot_id}: {outcome}", flush=True)
             elif time.time() - started > OP_TIMEOUT:
                 results[shot_id] = "TIMEOUT"
                 print(f"   ❌ {shot_id}: timed out", flush=True)

@@ -9,18 +9,18 @@
 - [x] Episode 1 audio and VO guide created
 - [x] Episode 1 assembly guide created
 - [x] Generate all 49 still images (shot map total; docs previously said 39)
-- [ ] Animate Scene 1 clips
-- [ ] Animate Scene 2 clips
-- [ ] Animate Scene 3 clips
-- [ ] Animate Scene 4 clips
-- [ ] Animate Scene 5 clips
-- [ ] Animate Scene 6 clips
-- [ ] Animate Scene 7 clips
-- [ ] Animate Scene 8 clips
-- [ ] Animate Scene 9 clips
-- [ ] Animate Scene 10 clips
-- [ ] Animate Scene 11 clips
-- [ ] Animate Scene 12 clips
+- [x] Animate Scene 1 clips
+- [x] Animate Scene 2 clips
+- [x] Animate Scene 3 clips
+- [x] Animate Scene 4 clips
+- [x] Animate Scene 5 clips
+- [x] Animate Scene 6 clips
+- [x] Animate Scene 7 clips
+- [x] Animate Scene 8 clips
+- [x] Animate Scene 9 clips
+- [x] Animate Scene 10 clips
+- [x] Animate Scene 11 clips
+- [x] Animate Scene 12 clips
 - [ ] Record Lydrix voice-over
 - [ ] Record Kat dialogue
 - [ ] Record Bolt dialogue
