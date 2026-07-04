@@ -57,30 +57,30 @@ For each shot:
 
 ## Tracker
 
-- [x] ⭐ S6-05 generated · [ ] animated
-- [x] ⭐ S2-03 generated · [ ] animated
-- [x] ⭐ S12-03 generated · [ ] animated
-- [x] ⭐ S10-02 generated · [ ] animated
-- [x] ⭐ S4-04 generated · [ ] animated
-- [x] S1-01 generated · [ ] animated
-- [x] S2-02 generated · [ ] animated
-- [x] S2-04 generated · [ ] animated
-- [x] S4-01 generated · [ ] animated
-- [x] S4-02 generated · [ ] animated
-- [x] S5-01 generated · [ ] animated
-- [x] S5-02 generated · [ ] animated
-- [x] S6-01 generated · [ ] animated
-- [x] S6-04 generated · [ ] animated
-- [x] S6-07 generated · [ ] animated
-- [x] S10-01 generated · [ ] animated
-- [x] S12-02 generated · [ ] animated
+- [x] ⭐ S6-05 generated · [x] animated
+- [x] ⭐ S2-03 generated · [x] animated
+- [x] ⭐ S12-03 generated · [x] animated
+- [x] ⭐ S10-02 generated · [x] animated
+- [x] ⭐ S4-04 generated · [x] animated
+- [x] S1-01 generated · [x] animated
+- [x] S2-02 generated · [x] animated
+- [x] S2-04 generated · [x] animated
+- [x] S4-01 generated · [x] animated
+- [x] S4-02 generated · [x] animated
+- [x] S5-01 generated · [x] animated
+- [x] S5-02 generated · [x] animated
+- [x] S6-01 generated · [x] animated
+- [x] S6-04 generated · [x] animated
+- [x] S6-07 generated · [x] animated
+- [x] S10-01 generated · [x] animated
+- [x] S12-02 generated · [x] animated
 
 🎉 **17/17 teaser keyframes generated 2026-07-03** — next: animation pass (Veo), VO, music, cut.
 - [ ] VO pulls recorded (Lydrix / Kat / Static King)
-- [ ] Music bed placed
-- [ ] 60s cut assembled in Resolve
-- [ ] 30s cut derived
-- [ ] 15s hook derived
+- [x] Music bed placed (MusicGen cues: audio/music/)
+- [x] 60s cut assembled (production/cut_teaser.py — ffmpeg pipeline)
+- [x] 30s cut derived
+- [x] 15s hook derived
 - [ ] Published 🚀
 
 **Quick win rule:** one shot counts.

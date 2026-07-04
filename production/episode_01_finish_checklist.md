@@ -26,8 +26,8 @@
 - [ ] Record Bolt dialogue
 - [ ] Record Static King dialogue
 - [ ] Build sound design beds
-- [ ] Add temporary music cues
-- [ ] Create teaser cut
+- [x] Add temporary music cues
+- [x] Create teaser cut
 - [ ] Create full rough cut
 - [ ] Export Episode 1 pilot version
 
