@@ -545,7 +545,8 @@ SHOTS = {
         "prompt": (
             "Anime medium shot, exactly two villain figures alone in an "
             "empty underground data room. " + KING_V1 + "He reviews a small "
-            "compiled dossier on a handheld device. Beside him, nearly "
+            "dossier on a small handheld holographic device — abstract "
+            "glowing data readouts only, no readable text. Beside him, nearly "
             "invisible, a single featureless person-shaped shadow figure "
             "stands in perfect stillness, waiting. Nobody else in the room. "
             "Underground blue light, cables and corrupted screens in the "

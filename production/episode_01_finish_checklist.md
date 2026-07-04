@@ -8,7 +8,7 @@
 - [x] Episode 1 motion notes created
 - [x] Episode 1 audio and VO guide created
 - [x] Episode 1 assembly guide created
-- [ ] Generate all 39 still images
+- [x] Generate all 49 still images (shot map total; docs previously said 39)
 - [ ] Animate Scene 1 clips
 - [ ] Animate Scene 2 clips
 - [ ] Animate Scene 3 clips
