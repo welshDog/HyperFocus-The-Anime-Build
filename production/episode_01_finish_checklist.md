@@ -28,8 +28,8 @@
 - [ ] Build sound design beds
 - [x] Add temporary music cues
 - [x] Create teaser cut
-- [ ] Create full rough cut
-- [ ] Export Episode 1 pilot version
+- [x] Create full rough cut
+- [x] Export Episode 1 pilot version (rough cut v1 — captions as dialogue, temp music; VO + sound design passes remain)
 
 ## Priority Shots To Generate First
 - [x] S1-03 Title Card
