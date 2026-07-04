@@ -75,7 +75,7 @@ For each shot:
 - [x] S10-01 generated · [x] animated
 - [x] S12-02 generated · [x] animated
 
-🎉 **17/17 teaser keyframes generated 2026-07-03** — next: animation pass (Veo), VO, music, cut.
+🎉 **17/17 generated AND animated — teaser cut shipped 2026-07-04** (`video/teaser/`)
 - [ ] VO pulls recorded (Lydrix / Kat / Static King)
 - [x] Music bed placed (MusicGen cues: audio/music/)
 - [x] 60s cut assembled (production/cut_teaser.py — ffmpeg pipeline)

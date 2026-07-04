@@ -2,6 +2,15 @@
 
 This folder contains all generated concept art and images for the Hyperfocus Mode anime project.
 
+> **📍 Where the production art actually lives (2026-07-04):** all 49 Episode 1
+> keyframes are in [`../generated/episode_01/`](../generated/episode_01/), named by shot
+> ID (`S1-01.png` … `S12-03.png`). Character consistency comes from versioned anchor
+> prompts ([`../character_consistency_pack.md`](../character_consistency_pack.md))
+> rather than standalone sheets, so the folders below stay reserved for future
+> standalone concept art / turnaround sheets. The status tracker below predates the
+> production pipeline — images marked "Generated" were made in early Perplexity
+> sessions and never saved into this repo.
+
 ---
 
 ## Folder Structure

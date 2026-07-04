@@ -1,3 +1,7 @@
 
 # local full-quality masters (too big for GitHub)
 *_full.mp4
+
+# secrets — NEVER commit (this .env holds HyperCode-ecosystem creds, not anime config)
+.env
+*.env

@@ -21,29 +21,27 @@ Setup for the AI generation layer: [`../docs/vertex_ai_mcp_setup.md`](../docs/ve
 
 ## The Stages
 
-### Stage 0 — Lock the look ✅ ready to run
-- Generate character sheets from [`../art/character_consistency_pack.md`](../art/character_consistency_pack.md)
-- Save to `art/images/characters/` — these are the reference images for everything after
-- **Gate:** Lydrix, Kat, Bolt, Static King each have an approved sheet
+### Stage 0 — Lock the look ✅ DONE (via anchor prompts)
+- Canon anchor prompts in [`../art/character_consistency_pack.md`](../art/character_consistency_pack.md) + versioned anchors baked into `generate_priority_shots.py` (KAT_V1, BOLT, LYDRIX_PLAIN, KING_V1)
+- *Standalone character sheets in `art/images/characters/` remain optional — anchors proved sufficient in production*
+- **Gate passed:** consistent cast across all 49 shots
 
-### Stage 1 — Prove the style (6 shots)
-- Generate the 6 priority keyframes: **S1-03, S2-03, S4-04, S6-05, S10-02, S12-03**
-- Review against canon; adjust anchor prompts if needed, bump pack version
-- **Gate:** all 6 look like the same show
+### Stage 1 — Prove the style (6 shots) ✅ DONE 2026-07-03
+- 6 priority keyframes generated + canon-reviewed (S1-03, S2-03, S4-04, S6-05, S10-02, S12-03)
+- **Gate passed:** all 6 look like the same show
 
-### Stage 2 — Teaser run (~17 shots)
-- Generate + animate only the shots in [`../video/teaser_shotlist.md`](../video/teaser_shotlist.md)
-- Record teaser VO pulls (Lydrix, Kat, Static King)
-- Cut the **60-second teaser** in Resolve, then derive the 30s and 15s cuts
-- **Gate:** teaser published — this is the first public proof-of-concept and the funding asset
+### Stage 2 — Teaser run (17 shots) ✅ DONE 2026-07-04
+- All 17 shots generated + animated; teaser cut via `cut_teaser.py` (ffmpeg, not Resolve)
+- Dialogue as styled captions (VO pass pending); temp score via MusicGen
+- 60s/30s/15s cuts in `video/teaser/` — **publish = next action** ([launch pack](../marketing/social_launch_pack.md))
 
-### Stage 3 — Full Episode 1 (39 shots)
-- Generate remaining keyframes → animate all clips → full VO → sound design
-- Assemble per [`episode_01_assembly_guide.md`](episode_01_assembly_guide.md)
+### Stage 3 — Full Episode 1 (49 shots) ✅ ROUGH CUT DONE 2026-07-04
+- All 49 keyframes (Imagen 4) + all 49 clips (Veo 3.1 Fast)
+- 4:51 scored rough cut via `cut_episode_01.py` → `video/episode_01/`
+- **Remaining for pilot v1:** VO recording, sound design beds, fine cut
 - Track progress in [`episode_01_finish_checklist.md`](episode_01_finish_checklist.md)
-- **Gate:** pilot proof-of-concept exported
 
-### Stage 4 — Outreach
+### Stage 4 — Outreach 🔨 CURRENT STAGE
 - Festivals, grants, community, then streamers — per [`../hyperfocus_mode_funding_plan.md`](../hyperfocus_mode_funding_plan.md) and [`../docs/streamer_pitch_strategy.md`](../docs/streamer_pitch_strategy.md)
 
 ---

@@ -43,13 +43,16 @@ This is not an idea on a napkin. Pre-production for Episode 1 is **complete**:
 |---|---|
 | Series pitch + story bible + season 1 arc (12 eps) | ✅ Done |
 | Full Episode 1 screenplay — "Overload and Sparks" | ✅ Done |
-| 39 shot-by-shot AI image prompts | ✅ Done |
+| 49 shot-by-shot AI image prompts | ✅ Done |
 | Motion notes for every shot | ✅ Done |
 | Voice scripts for every character | ✅ Done |
 | Audio + sound design guide | ✅ Done |
 | Edit assembly guide + finish checklist | ✅ Done |
-| Teaser trailer script (60s / 30s / 15s cuts) | ✅ Done |
-| Visual assets (keyframes, clips, VO) | 🔨 Next phase |
+| All 49 keyframes generated (Imagen 4) | ✅ Done |
+| All 49 clips animated (Veo 3.1) | ✅ Done |
+| Teaser — 60s/30s/15s cuts, scored | ✅ Done — `video/teaser/` |
+| Episode 1 rough cut — 4:51, scored | ✅ Done — `video/episode_01/` |
+| VO recording + sound design + fine cut | 🔨 Next phase |
 
 ---
 
@@ -57,10 +60,10 @@ This is not an idea on a napkin. Pre-production for Episode 1 is **complete**:
 
 We build in **small production units**, not one giant leap:
 
-1. **Character consistency pack** → lock the look ([`../art/character_consistency_pack.md`](../art/character_consistency_pack.md))
-2. **6 priority keyframes** → prove the style
-3. **Teaser shot run (~17 shots)** → cut the 60-second teaser ([`../video/teaser_shotlist.md`](../video/teaser_shotlist.md))
-4. **Full Episode 1 proof-of-concept** → 39 shots, animated, voiced, assembled
+1. **Character consistency pack** → lock the look ([`../art/character_consistency_pack.md`](../art/character_consistency_pack.md)) ✅
+2. **6 priority keyframes** → prove the style ✅
+3. **Teaser shot run (17 shots)** → cut the 60-second teaser ([`../video/teaser_shotlist.md`](../video/teaser_shotlist.md)) ✅
+4. **Full Episode 1 proof-of-concept** → 49 shots, animated, assembled ✅ (rough cut) → VO + fine cut next
 5. **Outreach** → community, grants, festivals, then streamers
 
 Full pipeline: [`../production/pipeline_plan.md`](../production/pipeline_plan.md)

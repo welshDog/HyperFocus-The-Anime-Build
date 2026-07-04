@@ -15,10 +15,13 @@ A neurodivergent technopath called **Lydrix** can build anything from anything w
 | Pitch, story bible, season 1 arc (12 eps) | ✅ Done |
 | Episode 1 screenplay — *"Overload and Sparks"* | ✅ Done |
 | Full production package (shots, motion, audio, assembly) | ✅ Done |
-| Teaser trailer script (60s / 30s / 15s) | ✅ Done |
-| Funding & pitch strategy | ✅ Done |
-| **Character sheets + keyframe generation** | 🔨 **Up next** |
-| Teaser cut → Episode 1 pilot | ⏳ After that |
+| All 49 Episode 1 keyframes (Imagen 4) | ✅ Done |
+| All 49 Episode 1 animated clips (Veo 3.1) | ✅ Done |
+| **Teaser — "Find The Warm Light"** (60s / 30s / 15s) | ✅ **[Watch it](video/teaser/)** |
+| **Episode 1 rough cut** (4:51, scored) | ✅ **[Watch it](video/episode_01/)** |
+| Teaser posted to socials | 🔨 **Up next** ([launch pack ready](marketing/social_launch_pack.md)) |
+| Voice-over recording | ⏳ Scripts ready in [`audio/voice_scripts/`](audio/voice_scripts/) |
+| Sound design + fine cut → pilot v1 | ⏳ After VO |
 
 Live progress: [Episode 1 Finish Checklist](production/episode_01_finish_checklist.md) · [Teaser Shotlist](video/teaser_shotlist.md)
 
