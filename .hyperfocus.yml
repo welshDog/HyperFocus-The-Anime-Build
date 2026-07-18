@@ -1,0 +1,12 @@
+# HyperFocus Z0ne repo manifest - read by scripts/gen_repo_map.py
+# Edit this file, then re-run the generator. Never hand-edit the map.
+
+name: "HyperFocus-The-Anime-Build"
+emoji: "🎬"
+tagline: "Anime build — EP1 rough cut + teaser + Bolt 3D figurine pipeline"
+category: "products"
+stack: "Video/3D pipeline"
+first_doc: "README.md"
+tier: "BUILDING"
+url: ""
+notes: ""
