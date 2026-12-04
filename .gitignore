@@ -5,3 +5,7 @@
 # secrets — NEVER commit (this .env holds HyperCode-ecosystem creds, not anime config)
 .env
 *.env
+
+# python bytecode
+__pycache__/
+*.pyc

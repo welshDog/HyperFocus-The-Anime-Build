@@ -41,5 +41,19 @@
 
 ✅ All 6 generated 2026-07-03 via Vertex AI Imagen 4 (`production/generate_priority_shots.py`) → `art/generated/episode_01/`
 
+## Vertical posts (added 2026-12-04)
+- [x] 15s vertical hook (`video/tiktok/tiktok_1_hook_15s.mp4`)
+- [x] 8.5s power-shot post, 6.5s villain-line post
+- [x] ~59s vertical full teaser
+- [x] Placeholder voices + word-by-word captions
+- [ ] Replace placeholder voices with real recordings
+- [ ] Post the teaser
+
+## Episodes 2–4 (added 2026-12-04)
+- [x] Screenplay + shot list drafted for Episodes 2, 3 and 4
+- [ ] Approve the new canon (see each draft's writer's notes)
+- [ ] Generate character sheets: Wren, Overclock, Pryce
+- [ ] Generate keyframes and clips — **paused until funds** (see `docs/PICKUP_WHEN_FUNDED.md`)
+
 ## Quick Win Rule
 If stuck, finish **one shot**. One shot counts.

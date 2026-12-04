@@ -1,6 +1,8 @@
 # Vertex AI MCP Setup Guide
 ## Hyperfocus Mode Anime — AI Production Pipeline
 
+> ⏸️ **Status 4 Dec 2026:** billing on project `hyperfocus-anime` is **off**, so every call returns `403 — requires billing to be enabled`. Also, Imagen endpoints were reported deprecated (dates conflict between sources) and Veo 3.0 / 2.0 were scheduled for retirement 30 Jun 2026. When billing is back, run `python production/probe_vertex_models.py` before generating anything. See [`PICKUP_WHEN_FUNDED.md`](PICKUP_WHEN_FUNDED.md).
+
 **Goal:** Connect Google Vertex AI to this workspace via MCP so we can run Imagen (image generation) and Veo (video generation) directly from chat — generating all 39 Episode 1 keyframes and animated clips without copy-pasting.
 
 ---

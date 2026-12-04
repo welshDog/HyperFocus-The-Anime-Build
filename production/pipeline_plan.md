@@ -41,6 +41,14 @@ Setup for the AI generation layer: [`../docs/vertex_ai_mcp_setup.md`](../docs/ve
 - **Remaining for pilot v1:** VO recording, sound design beds, fine cut
 - Track progress in [`episode_01_finish_checklist.md`](episode_01_finish_checklist.md)
 
+### Stage 3b — Vertical cuts ✅ DONE 2026-12-04
+- Four 1080×1920 posts via `cut_tiktok.py` → `video/tiktok/` (15s, 8.5s, 6.5s, ~59s)
+- Placeholder voices (`make_vo.py`, Kokoro) + word-by-word captions timed with Whisper
+- Episodes 2–4 written (screenplays + shot lists) ready for generation
+
+### ⏸️ PAUSED — generation needs funds
+- Google billing is off. Resume with [`../docs/PICKUP_WHEN_FUNDED.md`](../docs/PICKUP_WHEN_FUNDED.md)
+
 ### Stage 4 — Outreach 🔨 CURRENT STAGE
 - Festivals, grants, community, then streamers — per [`../hyperfocus_mode_funding_plan.md`](../hyperfocus_mode_funding_plan.md) and [`../docs/streamer_pitch_strategy.md`](../docs/streamer_pitch_strategy.md)
 

@@ -7,10 +7,13 @@
 |---|---|---|
 | YouTube | `video/teaser/hyperfocus_mode_teaser_60s.mp4` | Full teaser, pin the repo link |
 | X / Twitter | `video/teaser/hyperfocus_mode_teaser_30s.mp4` | Attach to Tweet 1 of the thread |
-| TikTok | `video/teaser/hyperfocus_mode_teaser_15s.mp4` | Hook cut |
-| Instagram Reels | `video/teaser/hyperfocus_mode_teaser_15s.mp4` | Same hook cut |
-| YouTube Shorts | `video/teaser/hyperfocus_mode_teaser_15s.mp4` | Same hook cut |
+| TikTok | `video/tiktok/tiktok_1_hook_15s.mp4` | **Vertical 1080×1920** hook cut with captions. Follow-ups: `tiktok_2_power_8_5s.mp4`, `tiktok_3_warm_light_6_5s.mp4` |
+| TikTok (long) | `video/tiktok/tiktok_4_full_60s.mp4` | Vertical ~59s full teaser |
+| Instagram Reels | `video/tiktok/tiktok_1_hook_15s.mp4` | Same vertical hook cut |
+| YouTube Shorts | `video/tiktok/tiktok_1_hook_15s.mp4` | Same vertical hook cut |
 | Kickstarter (later) | 60s cut | Hero video, top of page |
+
+> ⚠️ The vertical cuts use **placeholder AI voices** (Kokoro), not the real cast. Say so in the post if you want to be upfront, and replace them once the real voice-over is recorded. Rebuild with `python production/cut_tiktok.py`.
 
 ---
 
@@ -148,7 +151,7 @@
 
 1. **YouTube first** — upload 60s, grab the link
 2. **X thread** — paste the thread, 30s cut on Tweet 1, YouTube link in Tweet 8
-3. **TikTok → Reels → Shorts** — 15s hook, same caption
+3. **TikTok → Reels → Shorts** — vertical 15s hook from `video/tiktok/`, same caption; the 8.5s and 6.5s cuts make good follow-up posts
 4. Pin the X thread + YouTube link on the GitHub README (next commit)
 5. Repost pull-quote graphics over the following days — keep the drumbeat
 
