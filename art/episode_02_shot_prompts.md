@@ -163,7 +163,7 @@ Anime establishing interior. Warm cluttered creative workshop, paint everywhere,
 **Beat:** Kat tears the bench apart; Lydrix names where the cutter is.  
 **Motion:** handheld energy, then settles on Lydrix on the stairs
 ```
-Anime medium shot in a cluttered workshop. Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, tearing open drawers and tins looking for something, tools flying. On the wooden staircase behind her Quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, descending calmly, not breaking stride. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
+Anime medium shot in a cluttered workshop. Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, tearing open drawers and tins looking for something, tools flying. On the wooden staircase behind her, quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, descending calmly, not breaking stride. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
 --ar 16:9 --style anime
 ```
 
@@ -179,7 +179,7 @@ Anime insert close-up. A small glass cutter with a blue handle resting on a wood
 **Beat:** Kat promises the lamp by noon; Kat decides to make a plan.  
 **Motion:** slow orbit; warm, soft, slow
 ```
-Anime medium two-shot at a workbench. Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, holding a half-made glass lamp up to the light, determined smile. Beside her Quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, standing stiffly with arms folded, looking at the lamp not at her. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
+Anime medium two-shot at a workbench. Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, holding a half-made glass lamp up to the light, determined smile. Beside her, quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, standing stiffly with arms folded, looking at the lamp not at her. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
 --ar 16:9 --style anime
 ```
 
@@ -195,7 +195,7 @@ Anime insert close-up. A brown paper bag with a hand-drawn numbered list in penc
 **Beat:** The double tap: two taps on the shoulder.  
 **Motion:** locked; two small taps then hold
 ```
-Anime close-up of Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely's hand with paint-stained fingers tapping twice on the shoulder of a black hoodie. Warm amber workshop light. Gentle, deliberate. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
+Anime close-up of, young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely's hand with paint-stained fingers tapping twice on the shoulder of a black hoodie. Warm amber workshop light. Gentle, deliberate. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
 --ar 16:9 --style anime
 ```
 
@@ -216,7 +216,7 @@ Anime establishing shot, a busy outdoor street market in a low cyberpunk distric
 **Beat:** Lydrix carries the lamp box, Bolt leads on a clear route.  
 **Motion:** follow cam behind the stalls; gentle sway
 ```
-Anime medium shot behind the stalls at a market. Quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, carrying a cardboard box, shoulders just a little lower than before. Ahead of him Small delivery robot, roughly human shaped, mismatched mechanical parts from different tech eras, battered delivery satchel on one shoulder, scratched silver-white casing with orange and yellow paint patches, small hand-painted lightning bolt on chest, two large round expressive cartoon-like optical eyes, small speaker grille mouth, slight wobble on the left side, trundling on a clear path. Colourful stall backs and lanterns. Anime, crisp line art, cinematic, soft light.
+Anime medium shot behind the stalls at a market. Quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, carrying a cardboard box, shoulders just a little lower than before. Ahead of him, small delivery robot, roughly human shaped, mismatched mechanical parts from different tech eras, battered delivery satchel on one shoulder, scratched silver-white casing with orange and yellow paint patches, small hand-painted lightning bolt on chest, two large round expressive cartoon-like optical eyes, small speaker grille mouth, slight wobble on the left side, trundling on a clear path. Colourful stall backs and lanterns. Anime, crisp line art, cinematic, soft light.
 --ar 16:9 --style anime
 ```
 
@@ -256,7 +256,7 @@ Anime close-up portrait. Woman in her 40s, neat practical features, tired watchf
 **Beat:** Kat blocks Pryce with a lamp: 'Buy a lamp or move along.'  
 **Motion:** slow push-in; Kat is a wall
 ```
-Anime medium shot. Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, standing in a narrow alley between stalls holding a small crooked glass lamp, hand on hip, steady gaze. Facing her Woman in her 40s, neat practical features, tired watchful eyes, short dark hair with a few grey strands, pale grey Grid Watch uniform jacket with sleeves pushed up, notebook in one hand, calm composed expression, with a notebook, calm and polite. Warm lantern light behind Kat, cold blue behind Pryce. High-energy shonen anime, cyberpunk neon palette, crisp line art, detailed background, cinematic atmosphere, glitch aesthetic.
+Anime medium shot. Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, standing in a narrow alley between stalls holding a small crooked glass lamp, hand on hip, steady gaze. Facing her, woman in her 40s, neat practical features, tired watchful eyes, short dark hair with a few grey strands, pale grey Grid Watch uniform jacket with sleeves pushed up, notebook in one hand, calm composed expression, with a notebook, calm and polite. Warm lantern light behind Kat, cold blue behind Pryce. High-energy shonen anime, cyberpunk neon palette, crisp line art, detailed background, cinematic atmosphere, glitch aesthetic.
 --ar 16:9 --style anime
 ```
 
@@ -367,7 +367,7 @@ Anime close-up portrait. Young woman, mid-20s, confident strong build, white shi
 **Beat:** Kat pulls parts as Lydrix calls them out.  
 **Motion:** fast, joyful, handheld
 ```
-Anime medium shot, workshop. Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, pulling parts out of a biscuit tin and a drawer, laughing, hair coming loose. In the background Quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, pointing without looking, calling out where each thing is. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
+Anime medium shot, workshop. Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, pulling parts out of a biscuit tin and a drawer, laughing, hair coming loose. In the background, quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, pointing without looking, calling out where each thing is. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
 --ar 16:9 --style anime
 ```
 
@@ -391,7 +391,7 @@ Anime insert close-up. A hand-built analog radio handset made from an old headse
 **Beat:** Bolt: 'Loud. And. Clear. Over.'  
 **Motion:** static; tiny crackle pulse
 ```
-Anime extreme close-up of Small delivery robot, roughly human shaped, mismatched mechanical parts from different tech eras, battered delivery satchel on one shoulder, scratched silver-white casing with orange and yellow paint patches, small hand-painted lightning bolt on chest, two large round expressive cartoon-like optical eyes, small speaker grille mouth, slight wobble on the left side's large round expressive optical eyes, wide with delighted surprise, tiny crackle of static in the lenses. Warm amber workshop reflection. Charming comedy beat. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
+Anime extreme close-up of, small delivery robot, roughly human shaped, mismatched mechanical parts from different tech eras, battered delivery satchel on one shoulder, scratched silver-white casing with orange and yellow paint patches, small hand-painted lightning bolt on chest, two large round expressive cartoon-like optical eyes, small speaker grille mouth, slight wobble on the left side's large round expressive optical eyes, wide with delighted surprise, tiny crackle of static in the lenses. Warm amber workshop reflection. Charming comedy beat. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
 --ar 1:1 --style anime
 ```
 
@@ -412,7 +412,7 @@ Anime insert close-up. A brass wind-up kitchen timer with a bell on top, dial se
 **Beat:** Lydrix at the round window; Kat behind him with the timer.  
 **Motion:** slow push in
 ```
-Anime medium shot, attic room at night. Quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, seated at a small round window, eyes closed behind his shades, a hand-made radio handset in his lap. Behind him Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, sitting cross-legged on the floor with a brass timer in her lap, eyes on him. Warm lamp, a hint of red from outside. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
+Anime medium shot, attic room at night. Quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, seated at a small round window, eyes closed behind his shades, a hand-made radio handset in his lap. Behind him, young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, sitting cross-legged on the floor with a brass timer in her lap, eyes on him. Warm lamp, a hint of red from outside. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
 --ar 16:9 --style anime
 ```
 
@@ -441,7 +441,7 @@ Anime tech-sense hero view. Four thousand glittering points of light drifting li
 **Beat:** Bolt runs through the panic.  
 **Motion:** fast tracking; Bolt small against the crowd
 ```
-Anime wide action shot. The Sprawl district at night, low rooftops, washing lines, hand-painted shop signs, dimmer and more human than the city core, faint pale-blue Grid lines along walls and cables. A panicking crowd, red alert screens everywhere, and through the middle of it small and silver Small delivery robot, roughly human shaped, mismatched mechanical parts from different tech eras, battered delivery satchel on one shoulder, scratched silver-white casing with orange and yellow paint patches, small hand-painted lightning bolt on chest, two large round expressive cartoon-like optical eyes, small speaker grille mouth, slight wobble on the left side, running with wobbling steps, satchel bouncing. High-energy shonen anime, cyberpunk neon palette, crisp line art, detailed background, cinematic atmosphere, glitch aesthetic.
+Anime wide action shot. The Sprawl district at night, low rooftops, washing lines, hand-painted shop signs, dimmer and more human than the city core, faint pale-blue Grid lines along walls and cables. A panicking crowd, red alert screens everywhere, and through the middle of it small and silver, small delivery robot, roughly human shaped, mismatched mechanical parts from different tech eras, battered delivery satchel on one shoulder, scratched silver-white casing with orange and yellow paint patches, small hand-painted lightning bolt on chest, two large round expressive cartoon-like optical eyes, small speaker grille mouth, slight wobble on the left side, running with wobbling steps, satchel bouncing. High-energy shonen anime, cyberpunk neon palette, crisp line art, detailed background, cinematic atmosphere, glitch aesthetic.
 --ar 16:9 --style anime
 ```
 
@@ -481,7 +481,7 @@ Anime aerial shot of a night street. Three pale grey surveillance drones diving 
 **Beat:** Transit Hub 9: shutters sealed, seven people trapped.  
 **Motion:** slow push in; red lockdown lights pulse
 ```
-Anime interior establishing shot. A concrete transit concourse sealed by heavy steel shutters, red lockdown lights, seven people trapped: a family, an old man, two Grid Watch officers and Woman in her 40s, neat practical features, tired watchful eyes, short dark hair with a few grey strands, pale grey Grid Watch uniform jacket with sleeves pushed up, notebook in one hand, calm composed expression, with one hand flat on the shutter. Tense, claustrophobic. High-energy shonen anime, cyberpunk neon palette, crisp line art, detailed background, cinematic atmosphere, glitch aesthetic.
+Anime interior establishing shot. A concrete transit concourse sealed by heavy steel shutters, red lockdown lights, seven people trapped: a family, an old man, two Grid Watch officers and woman in her 40s, neat practical features, tired watchful eyes, short dark hair with a few grey strands, pale grey Grid Watch uniform jacket with sleeves pushed up, notebook in one hand, calm composed expression, with one hand flat on the shutter. Tense, claustrophobic. High-energy shonen anime, cyberpunk neon palette, crisp line art, detailed background, cinematic atmosphere, glitch aesthetic.
 --ar 16:9 --style anime
 ```
 
@@ -497,7 +497,7 @@ Anime medium close shot. Small delivery robot, roughly human shaped, mismatched 
 **Beat:** The shutters rise; people stumble out.  
 **Motion:** shutters rise; night air floods in
 ```
-Anime wide shot. Steel shutters grinding upward, cool blue night air flooding a transit concourse, people stumbling out gasping, crying and laughing, an old man squeezing Small delivery robot, roughly human shaped, mismatched mechanical parts from different tech eras, battered delivery satchel on one shoulder, scratched silver-white casing with orange and yellow paint patches, small hand-painted lightning bolt on chest, two large round expressive cartoon-like optical eyes, small speaker grille mouth, slight wobble on the left side's wrist. Emotional relief. High-energy shonen anime, cyberpunk neon palette, crisp line art, detailed background, cinematic atmosphere, glitch aesthetic.
+Anime wide shot. Steel shutters grinding upward, cool blue night air flooding a transit concourse, people stumbling out gasping, crying and laughing, an old man squeezing, small delivery robot, roughly human shaped, mismatched mechanical parts from different tech eras, battered delivery satchel on one shoulder, scratched silver-white casing with orange and yellow paint patches, small hand-painted lightning bolt on chest, two large round expressive cartoon-like optical eyes, small speaker grille mouth, slight wobble on the left side's wrist. Emotional relief. High-energy shonen anime, cyberpunk neon palette, crisp line art, detailed background, cinematic atmosphere, glitch aesthetic.
 --ar 16:9 --style anime
 ```
 
@@ -558,7 +558,7 @@ Anime insert close-up. A brass wind-up kitchen timer with its bell blurred from 
 **Beat:** Kat kneels, taps twice, takes his hands.  
 **Motion:** slow, quiet push-in
 ```
-Anime medium shot in a warm attic room at night. Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, kneeling in front of Quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, sitting rigid at a round window with blue glowing lenses, she tapping his shoulder twice then taking both his hands, calm and steady. Warm lamp, soft blue glow on her face. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
+Anime medium shot in a warm attic room at night. Young woman, mid-20s, confident strong build, white shirt with rolled-up sleeves, blue work overalls with paint marks, red jacket tied around her waist, light headband, hair tied back loosely, kneeling in front of, quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, sitting rigid at a round window with blue lit lenses, she tapping his shoulder twice then taking both his hands, calm and steady. Warm lamp, soft blue light on her face. Warm amber anime, crisp line art, detailed background, cinematic atmosphere, soft golden light.
 --ar 16:9 --style anime
 ```
 
@@ -566,7 +566,7 @@ Anime medium shot in a warm attic room at night. Young woman, mid-20s, confident
 **Beat:** The blue fades and he mumbles: under your grey hoodie.  
 **Motion:** glow fades; head tips forward
 ```
-Anime close-up portrait. Quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, the blue glow fading from his sunglasses, face softening, exhausted, head tipping forward. Warm amber light returning. Anime, crisp line art, cinematic, soft light.
+Anime close-up portrait. Quiet young man, early 20s, lean build, short messy dark hair, plain matte black hoodie, opaque dark rectangular sunglasses, white wired earphones, the blue light fading from his sunglasses, face softening, exhausted, head tipping forward. Warm amber light returning. Anime, crisp line art, cinematic, soft light.
 --ar 9:16 --style anime
 ```
 
