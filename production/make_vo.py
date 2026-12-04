@@ -26,8 +26,22 @@ HOME = Path(os.environ.get("HF_VOICE_DIR", r"C:\Users\Lyndz\tools\hf-voice"))
 
 # id -> (text, speaker, kokoro voice, lang, speed)
 LINES = {
+    # --- 15s hook / short posts ---
     "LX_not_a_choice": ("It's not a choice.", "LX", "am_liam", "en-us", 0.95),
     "SK_warm_light": ("Find the warm light.", "SK", "bm_lewis", "en-gb", 0.88),
+    # --- extra lines for the 60s cut ---
+    "SK_runs_on_grid": ("Nexus City runs on The Grid.", "SK", "bm_lewis", "en-gb", 0.9),
+    "SK_people_trust": ("The people trust it.", "SK", "bm_lewis", "en-gb", 0.9),
+    "SK_tear_down": ("Before we tear it down, we need to know how fast it fights back.",
+                     "SK", "bm_lewis", "en-gb", 0.95),
+    "LX_eight_million": ("Eight million people who never think about the systems "
+                         "keeping them alive.", "LX", "am_liam", "en-us", 1.0),
+    "LX_think_constantly": ("I think about them constantly.", "LX", "am_liam", "en-us", 0.95),
+    "LX_push": ("That's not a glitch. That's a push.", "LX", "am_liam", "en-us", 0.98),
+    "KT_storage": ("You can use the storage space upstairs.", "KT", "bf_emma", "en-gb", 1.0),
+    "LX_not_moving_in": ("I'm not moving in.", "LX", "am_liam", "en-us", 0.95),
+    "KT_sure_mate": ("Sure, mate.", "KT", "bf_emma", "en-gb", 1.0),
+    "SK_stopped_walking": ("Find the place he stopped walking.", "SK", "bm_lewis", "en-gb", 0.9),
 }
 
 
@@ -69,6 +83,20 @@ def transcribe():
         w0, w1 = words[0][1], words[-1][2]
         k = (off - on) / max(w1 - w0, 1e-6)
         words = [(w, on + (s - w0) * k, on + (e - w0) * k) for w, s, e in words]
+        # Show the SCRIPT's words (Whisper mishears things like "in" -> "ends").
+        # Keep Whisper's timing when the word counts agree, else split the speech
+        # span by word length.
+        script = text.replace("—", " ").split()
+        if len(script) == len(words):
+            words = [(sw, s, e) for sw, (_w, s, e) in zip(script, words)]
+        else:
+            weights = [len(w) + 1 for w in script]
+            t, tot = on, sum(weights)
+            words = []
+            for sw, wt in zip(script, weights):
+                d = (off - on) * wt / tot
+                words.append((sw, t, t + d))
+                t += d
         result[lid] = {
             "text": text, "speaker": spk, "voice": voice, "heard": heard,
             "start": round(on, 2), "end": round(off, 2),
