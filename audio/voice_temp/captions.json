@@ -1,0 +1,64 @@
+{
+  "LX_not_a_choice": {
+    "text": "It's not a choice.",
+    "speaker": "LX",
+    "voice": "am_liam",
+    "heard": "It's not a choice.",
+    "start": 0.03,
+    "end": 1.34,
+    "duration": 1.62,
+    "words": [
+      {
+        "w": "It's",
+        "start": 0.03,
+        "end": 0.37
+      },
+      {
+        "w": "not",
+        "start": 0.37,
+        "end": 0.68
+      },
+      {
+        "w": "a",
+        "start": 0.68,
+        "end": 0.97
+      },
+      {
+        "w": "choice.",
+        "start": 0.97,
+        "end": 1.34
+      }
+    ]
+  },
+  "SK_warm_light": {
+    "text": "Find the warm light.",
+    "speaker": "SK",
+    "voice": "bm_lewis",
+    "heard": "Find the warm light.",
+    "start": 0.04,
+    "end": 1.32,
+    "duration": 1.56,
+    "words": [
+      {
+        "w": "Find",
+        "start": 0.04,
+        "end": 0.46
+      },
+      {
+        "w": "the",
+        "start": 0.46,
+        "end": 0.62
+      },
+      {
+        "w": "warm",
+        "start": 0.62,
+        "end": 0.9
+      },
+      {
+        "w": "light.",
+        "start": 0.9,
+        "end": 1.32
+      }
+    ]
+  }
+}
